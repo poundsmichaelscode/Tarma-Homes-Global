@@ -40,7 +40,7 @@ function AboutPage() {
           </figure>
           <div className="space-y-5">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-leaf-deep">Leadership</p>
-            <h2 id="meet-our-ceo" className="text-3xl font-semibold text-primary-deep sm:text-4xl">Meet our CEO</h2>
+            <h2 id="meet-our-ceo" className="text-3xl font-semibold text-primary-deep sm:text-4xl">Meet The  CEO  of  Tamar  Homes </h2>
             <div>
               <h3 className="text-2xl font-semibold text-foreground">Olajumoke Esther Rhema</h3>
               <p className="mt-1 text-base font-semibold text-primary">Chief Executive Officer, TAMAR HOMES</p>
@@ -73,7 +73,7 @@ function AboutPage() {
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-leaf-deep">Our team</p>
             <h2 id="meet-our-business-manager" className="text-3xl font-semibold text-primary-deep sm:text-4xl">Meet our Business Manager</h2>
             <div>
-              <h3 className="text-2xl font-semibold text-foreground">Olabisi Abodunrin</h3>
+              <h3 className="text-2xl font-semibold text-foreground">Olabisi Grace Abodunrin</h3>
               <p className="mt-1 text-base font-semibold text-primary">Business Manager, TAMAR HOMES</p>
             </div>
             <p className="max-w-xl leading-relaxed text-muted-foreground">
@@ -149,14 +149,47 @@ function AboutPage() {
         </div>
       </section>
       <section className="bg-surface py-16">
-        <div className="container-site grid gap-6 md:grid-cols-3">
+        <div className="container-site grid gap-6 md:grid-cols-2">
           {[
-            { i: Target, t: "Our mission", d: "To make buying and selling property in Nigeria clearer, simpler and better informed." },
-            { i: Eye, t: "Our vision", d: "To be a trusted name for premium property sales." },
-            { i: ShieldCheck, t: "Our values", d: "Transparency, professionalism and respect for every client's decision." },
+            {
+              i: Target,
+              t: "Our mission",
+              d: "To provide real estate solutions that empower young people to find, buy and invest in real estate they understand.",
+            },
+            {
+              i: Eye,
+              t: "Our vision",
+              d: "To match ambitious young people with their dream luxury homes.",
+            },
           ].map(({ i: I, t, d }) => (
-            <div key={t} className="rounded-2xl border bg-background p-8"><I className="mb-4 h-8 w-8 text-leaf-deep" /><h2 className="mb-2 text-2xl text-primary-deep">{t}</h2><p className="text-muted-foreground">{d}</p></div>
+            <div key={t} className="rounded-2xl border bg-background p-8">
+              <I className="mb-4 h-8 w-8 text-leaf-deep" />
+              <h2 className="mb-2 text-2xl text-primary-deep">{t}</h2>
+              <p className="text-muted-foreground">{d}</p>
+            </div>
           ))}
+          <div className="rounded-2xl border bg-background p-8 md:col-span-2">
+            <div className="mb-8 flex flex-col items-center text-center">
+              <ShieldCheck className="mb-4 h-8 w-8 text-leaf-deep" />
+              <h2 className="text-2xl font-semibold text-primary-deep">
+                Our Core Values
+              </h2>
+            </div>
+            <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {[
+                { name: "Integrity", detail: "We say what we do." },
+                { name: "Work Smart, Work Hard", detail: "We work smart and work hard." },
+                { name: "Connection", detail: "We value relationships." },
+                { name: "Excellence", detail: "Never below our set standards." },
+                { name: "Team Building", detail: "We do everything together." },
+              ].map(({ name, detail }) => (
+                <li key={name} className="rounded-xl bg-surface p-4 text-center">
+                  <h3 className="font-semibold text-foreground">{name}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">{detail}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
     </>
